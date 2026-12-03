@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML models
+*.pth
+*.pt
+*.h5
+
+# Datasets
+data/
+datasets/
+medical_data/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
