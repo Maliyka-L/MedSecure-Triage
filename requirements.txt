@@ -3,7 +3,8 @@ pandas
 matplotlib
 torch
 torchvision
+medmnist
 jupyter
-scikit-learn 
+scikit-learn
 seaborn
 grad-cam
