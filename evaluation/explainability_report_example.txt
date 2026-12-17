@@ -1,0 +1,11 @@
+MEDSECURE TRIAGE - EXPLAINABILITY REPORT
+=======================================
+Case ID:            CASE-0001
+Prediction:         Pneumonia
+Confidence:         99.9%
+Heatmap Generated:  Yes
+Central Attention:  0.0%
+
+Summary: The model predicted Pneumonia with 99.9% confidence. Much of the model's attention is near the image edges, so this explanation should be treated with caution. This output supports, but does not replace, radiologist review.
+
+Actual label (evaluation only): Pneumonia
