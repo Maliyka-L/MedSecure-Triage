@@ -1,0 +1,21 @@
+Case ID,Prediction,Confidence (%),Pneumonia Probability (%),Risk,Priority,Recommendation
+CASE-0006,Pneumonia,100.0,100.0,High,1,Urgent - review first
+CASE-0011,Pneumonia,100.0,100.0,High,1,Urgent - review first
+CASE-0014,Pneumonia,100.0,100.0,High,1,Urgent - review first
+CASE-0017,Pneumonia,100.0,100.0,High,1,Urgent - review first
+CASE-0001,Pneumonia,99.9,99.9,High,1,Urgent - review first
+CASE-0002,Pneumonia,99.9,99.9,High,1,Urgent - review first
+CASE-0005,Pneumonia,99.9,99.9,High,1,Urgent - review first
+CASE-0008,Pneumonia,99.9,99.9,High,1,Urgent - review first
+CASE-0009,Pneumonia,99.9,99.9,High,1,Urgent - review first
+CASE-0010,Pneumonia,99.5,99.5,High,1,Urgent - review first
+CASE-0016,Pneumonia,99.5,99.5,High,1,Urgent - review first
+CASE-0007,Pneumonia,99.4,99.4,High,1,Urgent - review first
+CASE-0013,Pneumonia,99.4,99.4,High,1,Urgent - review first
+CASE-0019,Pneumonia,98.2,98.2,High,1,Urgent - review first
+CASE-0012,Pneumonia,96.0,96.0,High,1,Urgent - review first
+CASE-0015,Pneumonia,92.1,92.1,High,1,Urgent - review first
+CASE-0003,Pneumonia,88.1,88.1,High,1,Urgent - review first
+CASE-0018,Pneumonia,53.5,53.5,Medium,2,Review soon - model uncertain or moderate risk
+CASE-0020,Normal,95.9,4.1,Low,3,Routine - review in standard order
+CASE-0004,Normal,98.9,1.1,Low,3,Routine - review in standard order
